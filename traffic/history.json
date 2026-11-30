@@ -479,6 +479,10 @@
     "2026-11-27": {
       "count": 18,
       "uniques": 14
+    },
+    "2026-11-28": {
+      "count": 10,
+      "uniques": 7
     }
   },
   "forks": {
@@ -5350,6 +5354,38 @@
         "title": "k/32e6986477cb4b0ea872e2f3afd79e7e~tplv-a9rns2rl98-image.image",
         "uniques": 1
       }
+    ],
+    "2026-11-30": [
+      {
+        "count": 18,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 13
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/architecture.md",
+        "title": "/blob/main/docs/architecture.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/deployments/github-pages",
+        "title": "/deployments/github-pages",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/32e6986477cb4b0ea872e2f3afd79e7e~tplv-a9rns2rl98-image.image",
+        "title": "k/32e6986477cb4b0ea872e2f3afd79e7e~tplv-a9rns2rl98-image.image",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -6493,6 +6529,13 @@
         "referrer": "linkedin.com",
         "uniques": 1
       }
+    ],
+    "2026-11-30": [
+      {
+        "count": 1,
+        "referrer": "linkedin.com",
+        "uniques": 1
+      }
     ]
   },
   "repo": "nickatnight96/iphone-mirror-mcp",
@@ -6510,12 +6553,12 @@
   },
   "totals": {
     "clones": {
-      "count": 1894,
-      "uniques_day_sum": 1139
+      "count": 1904,
+      "uniques_day_sum": 1146
     },
     "views": {
-      "count": 453,
-      "uniques_day_sum": 237
+      "count": 454,
+      "uniques_day_sum": 238
     }
   },
   "views": {
@@ -6997,6 +7040,10 @@
     },
     "2026-11-27": {
       "count": 2,
+      "uniques": 1
+    },
+    "2026-11-28": {
+      "count": 1,
       "uniques": 1
     }
   },
