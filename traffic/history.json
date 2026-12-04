@@ -495,6 +495,14 @@
     "2026-12-01": {
       "count": 18,
       "uniques": 12
+    },
+    "2026-12-02": {
+      "count": 11,
+      "uniques": 9
+    },
+    "2026-12-03": {
+      "count": 11,
+      "uniques": 8
     }
   },
   "forks": {
@@ -5470,6 +5478,38 @@
         "title": "/deployments/github-pages",
         "uniques": 1
       }
+    ],
+    "2026-12-04": [
+      {
+        "count": 16,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 13
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "title": "/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/deployments/github-pages",
+        "title": "/deployments/github-pages",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -6637,12 +6677,12 @@
   },
   "totals": {
     "clones": {
-      "count": 1940,
-      "uniques_day_sum": 1171
+      "count": 1962,
+      "uniques_day_sum": 1188
     },
     "views": {
-      "count": 460,
-      "uniques_day_sum": 243
+      "count": 463,
+      "uniques_day_sum": 246
     }
   },
   "views": {
@@ -7141,6 +7181,14 @@
     "2026-12-01": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-03": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "watchers": {
