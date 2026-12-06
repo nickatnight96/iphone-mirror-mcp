@@ -503,6 +503,10 @@
     "2026-12-03": {
       "count": 11,
       "uniques": 8
+    },
+    "2026-12-04": {
+      "count": 28,
+      "uniques": 17
     }
   },
   "forks": {
@@ -5510,6 +5514,38 @@
         "title": "/releases/tag/v1.0.1",
         "uniques": 1
       }
+    ],
+    "2026-12-06": [
+      {
+        "count": 16,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 13
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "title": "/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/deployments/github-pages",
+        "title": "/deployments/github-pages",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -6660,6 +6696,13 @@
         "referrer": "linkedin.com",
         "uniques": 1
       }
+    ],
+    "2026-12-06": [
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      }
     ]
   },
   "repo": "nickatnight96/iphone-mirror-mcp",
@@ -6677,12 +6720,12 @@
   },
   "totals": {
     "clones": {
-      "count": 1962,
-      "uniques_day_sum": 1188
+      "count": 1990,
+      "uniques_day_sum": 1205
     },
     "views": {
-      "count": 463,
-      "uniques_day_sum": 246
+      "count": 466,
+      "uniques_day_sum": 249
     }
   },
   "views": {
@@ -7189,6 +7232,10 @@
     "2026-12-03": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-04": {
+      "count": 3,
+      "uniques": 3
     }
   },
   "watchers": {
