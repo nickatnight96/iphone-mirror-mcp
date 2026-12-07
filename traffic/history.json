@@ -507,6 +507,10 @@
     "2026-12-04": {
       "count": 28,
       "uniques": 17
+    },
+    "2026-12-05": {
+      "count": 8,
+      "uniques": 7
     }
   },
   "forks": {
@@ -5546,6 +5550,50 @@
         "title": "/deployments/github-pages",
         "uniques": 1
       }
+    ],
+    "2026-12-07": [
+      {
+        "count": 19,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 15
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/actions",
+        "title": "/actions",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "title": "/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/tools.md",
+        "title": "/blob/main/docs/tools.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/deployments/github-pages",
+        "title": "/deployments/github-pages",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -6703,6 +6751,28 @@
         "referrer": "DuckDuckGo",
         "uniques": 1
       }
+    ],
+    "2026-12-07": [
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "l.meta.ai",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "perplexity.ai",
+        "uniques": 1
+      }
     ]
   },
   "repo": "nickatnight96/iphone-mirror-mcp",
@@ -6720,12 +6790,12 @@
   },
   "totals": {
     "clones": {
-      "count": 1990,
-      "uniques_day_sum": 1205
+      "count": 1998,
+      "uniques_day_sum": 1212
     },
     "views": {
-      "count": 466,
-      "uniques_day_sum": 249
+      "count": 473,
+      "uniques_day_sum": 254
     }
   },
   "views": {
@@ -7236,6 +7306,10 @@
     "2026-12-04": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-12-05": {
+      "count": 7,
+      "uniques": 5
     }
   },
   "watchers": {
