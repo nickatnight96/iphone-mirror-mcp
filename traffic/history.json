@@ -511,6 +511,10 @@
     "2026-12-05": {
       "count": 8,
       "uniques": 7
+    },
+    "2026-12-06": {
+      "count": 11,
+      "uniques": 9
     }
   },
   "forks": {
@@ -5594,6 +5598,50 @@
         "title": "/deployments/github-pages",
         "uniques": 1
       }
+    ],
+    "2026-12-08": [
+      {
+        "count": 19,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 14
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/actions",
+        "title": "/actions",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "title": "/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/tools.md",
+        "title": "/blob/main/docs/tools.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/deployments/github-pages",
+        "title": "/deployments/github-pages",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -6790,12 +6838,12 @@
   },
   "totals": {
     "clones": {
-      "count": 1998,
-      "uniques_day_sum": 1212
+      "count": 2009,
+      "uniques_day_sum": 1221
     },
     "views": {
-      "count": 473,
-      "uniques_day_sum": 254
+      "count": 474,
+      "uniques_day_sum": 255
     }
   },
   "views": {
@@ -7310,6 +7358,10 @@
     "2026-12-05": {
       "count": 7,
       "uniques": 5
+    },
+    "2026-12-06": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "watchers": {
