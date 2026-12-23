@@ -571,6 +571,10 @@
     "2026-12-20": {
       "count": 14,
       "uniques": 12
+    },
+    "2026-12-21": {
+      "count": 32,
+      "uniques": 26
     }
   },
   "forks": {
@@ -6374,6 +6378,68 @@
         "title": "/blob/main/docs/getting-started.md",
         "uniques": 1
       }
+    ],
+    "2026-12-23": [
+      {
+        "count": 40,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 33
+      },
+      {
+        "count": 4,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 4
+      },
+      {
+        "count": 3,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "path": "/nickatnight96/iphone-mirror-mcp/issues",
+        "title": "/issues",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/clients.md",
+        "title": "/blob/main/docs/clients.md",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/HEAD/docs/getting-started.md",
+        "title": "/blob/HEAD/docs/getting-started.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "title": "/blob/main/Sources/MirrorCore/MirrorInput.swift",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/install.sh",
+        "title": "/blob/main/install.sh",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -7609,6 +7675,23 @@
         "referrer": "Google",
         "uniques": 2
       }
+    ],
+    "2026-12-23": [
+      {
+        "count": 3,
+        "referrer": "Google",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "chatgpt.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repo": "nickatnight96/iphone-mirror-mcp",
@@ -7626,12 +7709,12 @@
   },
   "totals": {
     "clones": {
-      "count": 2219,
-      "uniques_day_sum": 1369
+      "count": 2251,
+      "uniques_day_sum": 1395
     },
     "views": {
-      "count": 523,
-      "uniques_day_sum": 292
+      "count": 540,
+      "uniques_day_sum": 301
     }
   },
   "views": {
@@ -8206,6 +8289,10 @@
     "2026-12-20": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-12-21": {
+      "count": 17,
+      "uniques": 9
     }
   },
   "watchers": {
