@@ -575,6 +575,10 @@
     "2026-12-21": {
       "count": 32,
       "uniques": 26
+    },
+    "2026-12-22": {
+      "count": 23,
+      "uniques": 15
     }
   },
   "forks": {
@@ -6440,6 +6444,68 @@
         "title": "/blob/main/install.sh",
         "uniques": 1
       }
+    ],
+    "2026-12-24": [
+      {
+        "count": 41,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 35
+      },
+      {
+        "count": 4,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 4
+      },
+      {
+        "count": 3,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "path": "/nickatnight96/iphone-mirror-mcp/issues",
+        "title": "/issues",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/clients.md",
+        "title": "/blob/main/docs/clients.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases",
+        "title": "/releases",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/HEAD/docs/getting-started.md",
+        "title": "/blob/HEAD/docs/getting-started.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/troubleshooting.md",
+        "title": "/blob/main/docs/troubleshooting.md",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -7709,12 +7775,12 @@
   },
   "totals": {
     "clones": {
-      "count": 2251,
-      "uniques_day_sum": 1395
+      "count": 2274,
+      "uniques_day_sum": 1410
     },
     "views": {
-      "count": 540,
-      "uniques_day_sum": 301
+      "count": 545,
+      "uniques_day_sum": 306
     }
   },
   "views": {
@@ -8293,6 +8359,10 @@
     "2026-12-21": {
       "count": 17,
       "uniques": 9
+    },
+    "2026-12-22": {
+      "count": 5,
+      "uniques": 5
     }
   },
   "watchers": {
