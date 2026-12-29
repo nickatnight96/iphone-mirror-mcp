@@ -595,6 +595,14 @@
     "2026-12-26": {
       "count": 25,
       "uniques": 19
+    },
+    "2026-12-27": {
+      "count": 23,
+      "uniques": 19
+    },
+    "2026-12-28": {
+      "count": 37,
+      "uniques": 27
     }
   },
   "forks": {
@@ -6708,6 +6716,68 @@
         "title": "/blob/main/README.md",
         "uniques": 1
       }
+    ],
+    "2026-12-29": [
+      {
+        "count": 56,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 47
+      },
+      {
+        "count": 6,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 6
+      },
+      {
+        "count": 4,
+        "path": "/nickatnight96/iphone-mirror-mcp/issues",
+        "title": "/issues",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/clients.md",
+        "title": "/blob/main/docs/clients.md",
+        "uniques": 3
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/limitations.md",
+        "title": "/blob/main/docs/limitations.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/troubleshooting.md",
+        "title": "/blob/main/docs/troubleshooting.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases",
+        "title": "/releases",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/tree/14da7d5c244f1bac933874b67d9f9f3dde4ad757",
+        "title": "/tree/14da7d5c244f1bac933874b67d9f9f3dde4ad757",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/HEAD/docs/getting-started.md",
+        "title": "/blob/HEAD/docs/getting-started.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -8014,6 +8084,33 @@
         "referrer": "github.com",
         "uniques": 1
       }
+    ],
+    "2026-12-29": [
+      {
+        "count": 2,
+        "referrer": "chatgpt.com",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "Bing",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "Google",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repo": "nickatnight96/iphone-mirror-mcp",
@@ -8031,12 +8128,12 @@
   },
   "totals": {
     "clones": {
-      "count": 2362,
-      "uniques_day_sum": 1475
+      "count": 2422,
+      "uniques_day_sum": 1521
     },
     "views": {
-      "count": 572,
-      "uniques_day_sum": 325
+      "count": 584,
+      "uniques_day_sum": 335
     }
   },
   "views": {
@@ -8635,6 +8732,14 @@
     "2026-12-26": {
       "count": 5,
       "uniques": 5
+    },
+    "2026-12-27": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-28": {
+      "count": 9,
+      "uniques": 7
     }
   },
   "watchers": {
