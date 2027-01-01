@@ -607,6 +607,10 @@
     "2026-12-29": {
       "count": 22,
       "uniques": 19
+    },
+    "2026-12-30": {
+      "count": 39,
+      "uniques": 24
     }
   },
   "forks": {
@@ -6844,6 +6848,68 @@
         "title": "/blob/HEAD/docs/getting-started.md",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 62,
+        "path": "/nickatnight96/iphone-mirror-mcp",
+        "title": "Overview",
+        "uniques": 53
+      },
+      {
+        "count": 5,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases/tag/v1.0.1",
+        "title": "/releases/tag/v1.0.1",
+        "uniques": 5
+      },
+      {
+        "count": 3,
+        "path": "/nickatnight96/iphone-mirror-mcp/issues",
+        "title": "/issues",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/clients.md",
+        "title": "/blob/main/docs/clients.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/getting-started.md",
+        "title": "/blob/main/docs/getting-started.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/troubleshooting.md",
+        "title": "/blob/main/docs/troubleshooting.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/releases",
+        "title": "/releases",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/nickatnight96/iphone-mirror-mcp/tree/14da7d5c244f1bac933874b67d9f9f3dde4ad757",
+        "title": "/tree/14da7d5c244f1bac933874b67d9f9f3dde4ad757",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/HEAD/docs/getting-started.md",
+        "title": "/blob/HEAD/docs/getting-started.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/nickatnight96/iphone-mirror-mcp/blob/main/docs/architecture.md",
+        "title": "/blob/main/docs/architecture.md",
+        "uniques": 1
+      }
     ]
   },
   "referrers": {
@@ -8221,12 +8287,12 @@
   },
   "totals": {
     "clones": {
-      "count": 2444,
-      "uniques_day_sum": 1540
+      "count": 2483,
+      "uniques_day_sum": 1564
     },
     "views": {
-      "count": 595,
-      "uniques_day_sum": 344
+      "count": 598,
+      "uniques_day_sum": 347
     }
   },
   "views": {
@@ -8837,6 +8903,10 @@
     "2026-12-29": {
       "count": 11,
       "uniques": 9
+    },
+    "2026-12-30": {
+      "count": 3,
+      "uniques": 3
     }
   },
   "watchers": {
